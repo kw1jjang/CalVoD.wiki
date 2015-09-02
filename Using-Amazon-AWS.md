@@ -1,14 +1,3 @@
-**EC2 Server updates**
-* System created Wed. 9/12
-* System updated Fri. 9/21 ("sudo yum update")
-* System updated Sun. 10/7 ("sudo yum update")
-
-**IP Specifics**
-* EC2 Server behind a firewall
-* Private IP: 10.29.147.60
-* Public IP: 107.21.135.254
-* All ports specified as connectable
-
 **How the FTP server library works**
 * One main class, FTPHandler that has all commands.
 * Stores a dictionary of commands (all four-letter commands)
@@ -49,7 +38,7 @@
 
 * To change the operation of pyftpdlib, try your best to inherit classes made in pyftpdlib, then change inherited functions. Change pyftpdlib as little as possible.
 
-**Implemented "Streaming" version 10/15/12**
+**Implemented "Streaming" version**
 * While a cap on the data transmission size has been implemented, the python read() command adds a few bytes onto the end. That is, if 100 byte is specified, it may read 140 bytes, and then the client receives 124 bytes. Not sure of why this is the case.
 * Original FTPHandler file is wrapped in a class called StreamFTP. This class does little more than call the modified classes; the original logic is mostly unchanged. However, this class makes it easier to debug by printing out statements at certain times.
 * Connection times packets to send by using a modified Producer, FilePacketProducer, that waits before reading more from a particular file.
