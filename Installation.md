@@ -1,7 +1,7 @@
 FTP Server library
 * https://code.google.com/p/pyftpdlib/downloads/list
-* Must use version 0.7.0
-* sudo easy_install pyftpdlib==0.7.0
+* Must use version 1.4.0
+* sudo easy_install pyftpdlib==1.4.0
 
 FTP Client library
 * https://github.com/lenz/python-smartftp
