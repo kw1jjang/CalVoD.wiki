@@ -1,3 +1,7 @@
+Pyftpdlib 1.4.0
+https://pypi.python.org/pypi/pyftpdlib
+
+
 FTP Backend
 * ftplib (http://docs.python.org/library/ftplib.html)
  * Using smartftp version (https://github.com/lenz/python-smartftp)
