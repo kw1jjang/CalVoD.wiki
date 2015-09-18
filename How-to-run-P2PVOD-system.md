@@ -17,4 +17,5 @@ To implement the caches and users:
             
 **Step 4:**               
 To terminate the system:             
-1. Run kill_all.sh (Note: In each of kill_tracker, kill_server, kill_caches, kill_user, make sure that python process is capitalized or non-capitalized, depending on local installation of Python.)            
+1. Run kill_all.sh         
+(Note: In each of kill_tracker, kill_server, kill_caches, kill_user, make sure that python process is capitalized or non-capitalized, depending on local installation of Python.)            
