@@ -11,8 +11,8 @@ To run the tracker and server:
             
 **Step 3:**          
 To implement the caches and users:          
-1. Open another tab on the terminal and run populate_cache.sh and cache.py               
-2. Open another tab on the terminal and run populate_user.sh and user.py            
+1. Open another tab on the terminal and run populate_cache.sh              
+2. Open another tab on the terminal and run populate_user.sh           
 3. Select the video file that you want to watch.             
             
 **Step 4:**               
