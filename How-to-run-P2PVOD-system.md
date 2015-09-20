@@ -29,4 +29,4 @@ To terminate the system:
 * The populate_cache.sh creates a directory called caches and makes subdirectories numbered 1,2,3.. and cleans the directories before running cache.py.    
 * The cache.py manages the cache-server, maintains an actual connection with the server and check if the cache is properly serving the user needs. Each cache has an handler that takes care of connection with that cache.   
 * The populate_users.sh creates a directory called users and makes subdirectories numbered 1,2,3.. and cleans the directories before running user.py.    
-* The user.py connects the user to the server. The caches are downloaded from the server and remaining video is downloaded from the server directly.    
+* The user is asked to choose a video from a list of videos that he wants to watch. The user.py connects the user to the server. The caches are downloaded from the server and remaining video is downloaded from the server directly.    
