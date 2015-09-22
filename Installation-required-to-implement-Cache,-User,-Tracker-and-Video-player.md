@@ -44,4 +44,23 @@ The VLC player is an appropriate player for this system, since it is capable of 
 Install the VLC player on your system.
 MacOS : Install VLC. Copy VLC into VLC2. Do the following.
 http://www.hackersgarage.com/vlc-is-not-supposed-to-be-run-as-root-sorry-solution.html
-Then you can run VLC as a root.
+Then you can run VLC as a root.       
+     
+ 
+**Various Python packages**
+* sudo easy_install ec2-ssh
+* sudo easy_install numpy
+
+**SCP**
+* scp -i <sshkey> <local-file-path> ec2-user@ec2-174-129-174-31.compute-1.amazonaws.com:.
+* Substitute in EC2 instance's specified public IP
+
+**SSH**
+* ssh -i key2.pem ec2-user@ec2-174-129-174-31.compute-1.amazonaws.com
+* Substitute in EC2 instance's specified public IP
+
+**Git (SSH key install on EC2 servers)**
+* https://help.github.com/articles/set-up-git
+* git init
+* git remote add origin git@github.com:yanlisa/P2PVideoShare.git
+* git pull origin master
