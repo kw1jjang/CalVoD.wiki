@@ -14,13 +14,16 @@ To run the tracker and server:
             
 **Step 3:**          
 To implement the caches and users:          
-1. Open another tab on the terminal and run populate_cache.sh              
-2. Open another tab on the terminal and run populate_user.sh           
+1. Open another tab on the terminal and run populate_cache.sh      
+            <pre><code>populate_cache.sh</code></pre>     
+2. Open another tab on the terminal and run populate_user.sh         
+      <pre><code>populate_user.sh</code></pre>     
 3. Select the video file that you want to watch.             
             
 **Step 4:**               
 To terminate the system:             
-1. Run kill_all.sh         
+1. Run kill_all.sh    
+         <pre><code>kill_all.sh</code></pre>      
 (Note: In each of kill_tracker, kill_server, kill_caches, kill_user, make sure that python process is capitalized or non-capitalized, depending on local installation of Python.)     
 
 
