@@ -2,7 +2,7 @@
 To encode the video files:            
 1. Move to the directory where all the video files (*.flv) files are stored.         
 2. Encode these files (Note: The name of the video file must be formatted to 'file-<filename>') 
-`encode_new.py file-***.flv`          
+```encode_new.py file-***.flv```    
 3. The number of chunks of the video file is determined by th average bitrate of the file and the encoded chunks of the file are stored in video-<videoname> directory.         
              
 **Step 2:**           
