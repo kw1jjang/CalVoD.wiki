@@ -1,14 +1,16 @@
 **Step 1:**       
 To encode the video files:            
 1. Move to the directory where all the video files (*.flv) files are stored.         
-2. Encode these files (Note: The name of the video file must be formatted to 'file-<filename>') 
-```encode_new.py file-***.flv```    
+2. Encode these files (Note: the video file must be formatted to "file-<filename>.flv") 
+<pre><code>encode_new.py file-***.flv</code></pre>  
 3. The number of chunks of the video file is determined by th average bitrate of the file and the encoded chunks of the file are stored in video-<videoname> directory.         
              
-**Step 2:**           
+**Step 2:**
 To run the tracker and server:             
-1. Create a directory log           
-2. Run the ./run.sh file in the terminal            
+1. Create a directory log.
+2. Run run.sh
+<pre><code>./run.sh</code></pre>  
+        
             
 **Step 3:**          
 To implement the caches and users:          
