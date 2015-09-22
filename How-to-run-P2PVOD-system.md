@@ -7,7 +7,7 @@ To encode the video files:
              
 **Step 2:**
 To run the tracker and server:             
-1. Create a directory log.
+1. Create a directory log.    
 2. Run run.sh
 <pre><code>./run.sh</code></pre>  
         
