@@ -17,11 +17,14 @@ https://pypi.python.org/pypi/pyftpdlib
 
 **Erasure Coding**
 * zfec 1.4.24 (http://pypi.python.org/pypi/zfec)
-* Hao used jErasure but I chose to use zfec because it provides python APIs. Also, in terms of performance, it does well. (http://www.usenix.org/events/fast09/tech/full_papers/plank/plank.pdf)
-* Installed on Dropbox/P2PVideoShare/libarry/zfec-1.4.24
-* Not installed on EC2 server (need to do this)
-* Wrote test codes.
- * zfec-1.4.24/zfec/test_encode.py, test_decode.py : Run encode.py and then it will produce 40 coded chunks from 'diablo.flv'. Run decode.py and then it will choose randomly chosen 20 coded chunks and recover the original file.
+* Alternatively, you can run python's "easy_install zfec"    
+* NOTE: jErasure can be used but zfec provides python APIs. Also, in terms of performance, it does well. (http://www.usenix.org/events/fast09/tech/full_papers/plank/plank.pdf)   
+* Install Python 2.7 setuptools http://pypi.python.org/pypi/setuptools
+* There are a few issues with running easy_install on Mac OS X with XCode 4 installed. Re-install Python 2.7 and setuptools in this case, and run
+* sudo ARCHFLAGS="-arch i386 -arch x86_64" easy_install zfec
+* If problems happen on gcc (EC2): sudo yum install gcc
+* If no Python.h found (EC2): sudo yum install python-devel
+* Then sudo easy_install zfec will work.    
 
 **Video Handling**
 * Best video manipulation library for python? (http://stackoverflow.com/questions/220866/best-video-manipulation-library-for-python)
