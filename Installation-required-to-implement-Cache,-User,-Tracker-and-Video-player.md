@@ -1,7 +1,9 @@
 **IMPLEMENTATION OF CACHE AND USER**         
 In this system we use require additional libraries. Download the following:   
-
-**Pyftpdlib 1.4.0**
+**FTP Server library**
+* https://code.google.com/p/pyftpdlib/downloads/list
+* Must use version 1.4.0
+* sudo easy_install pyftpdlib==1.4.0
 https://pypi.python.org/pypi/pyftpdlib
 
 **FTP Backend**
