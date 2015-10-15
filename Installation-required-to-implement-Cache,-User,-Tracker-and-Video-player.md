@@ -15,6 +15,13 @@ https://pypi.python.org/pypi/pyftpdlib
 * This should be done sparingly. If anything, create the ftpclient class such that it inherits from ftplib functions, and overwrite those instead. We do not want to inherently change the inner workings of ftplib, as it is a general Python library.
 * FTP data transfers set up passively, as client is most likely behind a NAT as well and will have public/private IP discrepancy.
 
+**Metadata Reader**
+*First download Mediainfo from here: https://mediaarea.net/en/MediaInfo/Download
+*If using Ubuntu, can download with sudo apt-get mediainfo
+*Then install python wrapper:
+*easy_install pymediainfo
+*This is only needed if you intend to encode files.
+
 **Erasure Coding**
 * zfec 1.4.24 (http://pypi.python.org/pypi/zfec)
 * Alternatively, you can run python's "easy_install zfec"    
