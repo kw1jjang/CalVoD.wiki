@@ -16,11 +16,11 @@ https://pypi.python.org/pypi/pyftpdlib
 * FTP data transfers set up passively, as client is most likely behind a NAT as well and will have public/private IP discrepancy.
 
 **Metadata Reader**
-*First download Mediainfo from here: https://mediaarea.net/en/MediaInfo/Download
-*If using Ubuntu, can download with sudo apt-get mediainfo
-*Then install python wrapper:
-*easy_install pymediainfo
-*This is only needed if you intend to encode files.
+* First download Mediainfo from here: https://mediaarea.net/en/MediaInfo/Download
+* If using Ubuntu, can download with sudo apt-get media info
+* Then install python wrapper:
+* easy_install pymediainfo
+* This is only needed if you intend to encode files.
 
 **Erasure Coding**
 * zfec 1.4.24 (http://pypi.python.org/pypi/zfec)
