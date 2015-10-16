@@ -17,6 +17,7 @@ https://pypi.python.org/pypi/pyftpdlib
 
 **Metadata Reader**
 * First download Mediainfo from here: https://mediaarea.net/en/MediaInfo/Download
+* Make sure that you get the Command Line Interface (CLI) and not GUI.
 * If using Ubuntu, can download with sudo apt-get media info
 * Then install python wrapper:
 * easy_install pymediainfo
