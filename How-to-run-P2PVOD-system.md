@@ -26,18 +26,18 @@ To terminate the system:
 **To run Across Multiple Machines**
 
 1. Run the tracker:
-python tracker.py your_ip_address port
+<pre><code>python tracker.py your_ip_address port</code></pre>
 2. Run the server:
 <pre><code>python server.py your_ip_address different_port</code></pre>
 3. Run the cache:
 <pre><code>python cache.py</code></pre>
 Enter the information it asks for. If using a different computer, make sure you type in your correct ip  address
 Also, make sure that the contents of tracker_address.txt is correct. It should be of the form of:
-http://ip_address:port/req/ for ipv4.
-http://[ip_address]:port/req/ for ipv6.
+<pre><code>http://ip_address:port/req/ for ipv4.
+http://[ip_address]:port/req/ for ipv6.</code></pre>
 If you are unsure of what it is supposed to be, just look at the contents of tracker_address.txt of the   computer that is running the tracker. The cache itself will be stored in whatever directory you call python in. For example, if you are in a directory called caches/cache001, then you want to type in python ../../cache.py to run cache.py and store the contents of the cache in the proper directory.
 4. Run the user:
-python user_gui.py development.ini
+<pre><code>python user_gui.py development.ini</code></pre>
 Make sure that the tracker address inside of development.ini matches the address of the tracker. See above for details.
 
 *Issues:
