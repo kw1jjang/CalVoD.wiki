@@ -40,8 +40,8 @@ If you are unsure of what it is supposed to be, just look at the contents of tra
 <pre><code>python user_gui.py development.ini</code></pre>
 Make sure that the tracker address inside of development.ini matches the address of the tracker. See above for details.
 
-*Issues:
- Currently, ipv4 users cannot connect to caches or servers that are on ipv6. Ipv6 caches and users can connect to servers and caches that are on ipv4.
+Issues:
+Currently, ipv4 users cannot connect to caches or servers that are on ipv6. Ipv6 caches and users can connect to servers and caches that are on ipv4.
 
 **OVERVIEW**
 * First when we run the ./run.sh file, it first removes the existing log.    
