@@ -23,6 +23,24 @@ To terminate the system:
 1. Run ./kill_all.sh    
          <pre><code>./kill_all.sh</code></pre>      (Note: In each of kill_tracker, kill_server, kill_caches, kill_user, make sure that python process is capitalized or non-capitalized, depending on local installation of Python.)     
 
+**To run Across Multiple Machines**
+*1. Run the tracker:
+* python tracker.py your_ip_address port
+*2. Run the server:
+  python server.py your_ip_address different_port
+*3. Run the cache:
+  python cache.py
+  Enter the information it asks for. If using a different computer, make sure you type in your correct ip  address
+  Also, make sure that the contents of tracker_address.txt is correct. It should be of the form of:
+  http://ip_address:port/req/ for ipv4.
+  http://[ip_address]:port/req/ for ipv6.
+  If you are unsure of what it is supposed to be, just look at the contents of tracker_address.txt of the   computer that is running the tracker. The cache itself will be stored in whatever directory you call python in. For example, if you are in a directory called caches/cache001, then you want to type in python ../../cache.py to run cache.py and store the contents of the cache in the proper directory.
+*4. Run the user:
+  python user_gui.py development.ini
+  Make sure that the tracker address inside of development.ini matches the address of the tracker. See above for details.
+
+*Issues:
+ Currently, ipv4 users cannot connect to caches or servers that are on ipv6. Ipv6 caches and users can connect to servers and caches that are on ipv4.
 
 **OVERVIEW**
 * First when we run the ./run.sh file, it first removes the existing log.    
