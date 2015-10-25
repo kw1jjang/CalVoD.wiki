@@ -28,9 +28,9 @@ To terminate the system:
 1. Run the tracker:
 python tracker.py your_ip_address port
 2. Run the server:
-python server.py your_ip_address different_port
+<pre><code>python server.py your_ip_address different_port</code></pre>
 3. Run the cache:
-python cache.py
+<pre><code>python cache.py</code></pre>
 Enter the information it asks for. If using a different computer, make sure you type in your correct ip  address
 Also, make sure that the contents of tracker_address.txt is correct. It should be of the form of:
 http://ip_address:port/req/ for ipv4.
