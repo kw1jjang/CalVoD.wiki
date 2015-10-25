@@ -4,7 +4,12 @@ In this system we use require additional libraries. Download the following:
 **FTP Server library**
 * https://code.google.com/p/pyftpdlib/downloads/list
 * Must use version 1.4.0
-* sudo easy_install pyftpdlib==1.4.0        
+* sudo easy_install pyftpdlib==1.4.0
+
+* Above is not correct. must use pyftpdlib version 0.7.0
+* Otherwise cache will not run properly. Install by:
+* sudo easy_install pyftpdlib==0.7.0
+        
 https://pypi.python.org/pypi/pyftpdlib
 
 **FTP Backend**
@@ -48,7 +53,13 @@ https://pypi.python.org/pypi/pyftpdlib
 **IMPLEMENTATION OF TRACKER**         
 Tracker is a web server. In order to implement this web server in python we use webpy (http://webpy.org).
 
-To install webpy: sudo pip install web.py     
+To install webpy: sudo pip install web.py
+The above is now out of date. You must install the specific version of webpy here:
+https://github.com/webpy/webpy/tree/25a5417ce5e8dd684026f85f5b7648c69db37359
+Either download the zip at this url and run: python setup.py install or
+git clone https://github.com/webpy/webpy.git
+git checkout 25a5417ce5
+python setup.py install      
    
 **IMPLEMENTATION OF VIDEO PLAYER**       
 Currently the video files we use in this system are .flv files.   
