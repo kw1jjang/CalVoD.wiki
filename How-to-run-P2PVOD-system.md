@@ -27,6 +27,10 @@ To terminate the system:
 
 1. Run the tracker:
 <pre><code>python tracker.py your_ip_address port</code></pre>
+If you want to run on localhost, just type in
+<pre><code>python tracker.py port</code></pre>
+or type in:
+<pre><code>python tracker.py 0.0.0.0 port</code></pre>
 2. Run the server:
 <pre><code>python server.py your_ip_address different_port</code></pre>
 3. Run the cache:
