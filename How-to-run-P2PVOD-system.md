@@ -1,10 +1,12 @@
 **Step 1:**       
-To encode the video files:            
-1. Move to the directory where all the video files (*.flv) (*.mkv) files are stored.         
-2. Encode these files (Note: the video file must input as: "file-filename.ext"). The video name does not matter, but must be designated with the file- flag. 
-<pre><code>python encode_new.py file-***.flv</code></pre>  
-3. The number of chunks of the video file is determined by th average bitrate of the file and the encoded chunks of the file are stored in video-<videoname> directory.         
-             
+Encode video files:            
+1. Move to the directory, where all the video files (*.flv) (*.mkv) files are stored.         
+2. Encode the video with the following command (the video can have arbitrary name, the encoder used to require a file-NAME.ext format, but it is not a requirement anymore) 
+<pre><code>python encode_new.py FILENAME.flv</code></pre>  
+3. The number of chunks of the video file is determined by the average bitrate of the file and the encoded chunks of the file are stored in the FILENAME directory inside the server directory.         
+4. video_info.csv will be updated automatically, which will be used later by the tracker (will make it more robust later)
+
+
 **Step 2:**
 To run the tracker and server:             
 1. Create a directory log.    
@@ -26,19 +28,19 @@ To terminate the system:
 **To run Across Multiple Machines**
 
 1. Run the tracker:
-<pre><code>python tracker.py your_ip_address port</code></pre>
+<pre><code>python tracker.py IP_ADDRESS PORT</code></pre>
 If you want to run on localhost, just type in
-<pre><code>python tracker.py port</code></pre>
+<pre><code>python tracker.py PORT</code></pre>
 or type in:
-<pre><code>python tracker.py 0.0.0.0 port</code></pre>
+<pre><code>python tracker.py 0.0.0.0 PORT</code></pre>
 2. Run the server:
-<pre><code>python server.py your_ip_address different_port</code></pre>
+<pre><code>python server.py IP_ADDRESS ANOTHER_PORT</code></pre>
 3. Run the cache:
 <pre><code>python cache.py</code></pre>
 Enter the information it asks for. If using a different computer, make sure you type in your correct ip  address
 Also, make sure that the contents of tracker_address.txt is correct. It should be of the form of:
-<pre><code>http://ip_address:port/req/ for ipv4.
-http://[ip_address]:port/req/ for ipv6.</code></pre>
+<pre><code>http://ip_address:port/req/ for ipv4
+http://[ip_address]:port/req/ for ipv6</code></pre>
 If you are unsure of what it is supposed to be, just look at the contents of tracker_address.txt of the   computer that is running the tracker. The cache itself will be stored in whatever directory you call python in. For example, if you are in a directory called caches/cache001, then you want to type in python ../../cache.py to run cache.py and store the contents of the cache in the proper directory.
 4. Run the user:
 <pre><code>python user_gui.py development.ini</code></pre>
