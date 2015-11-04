@@ -8,4 +8,5 @@
 * Now git clone the url
 <pre><code>git clone https://github.com/kw1jjang/P2PVoD.git</code></pre>   
 * Then git pull, to get all the files on this system
-* Install all the re 
+* Install all the required dependencies as mentioned in the Installation required to implement caches, users and tracker page.
+
