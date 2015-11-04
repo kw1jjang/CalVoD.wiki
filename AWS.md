@@ -1,5 +1,11 @@
 **Step 1**    
 * Launch an Amazon EC2 Linux instance.
-* Connect to this instance via ssh.
+* Connect to this instance via ssh.      
+
 **Step 2**   
 * In the amazon instance, install git
+<pre><code>sudo yum install git</code></pre>  
+* Now git clone the url
+<pre><code>git clone https://github.com/kw1jjang/P2PVoD.git</code></pre>   
+* Then git pull, to get all the files on this system
+* Install all the re 
