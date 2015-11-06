@@ -7,7 +7,7 @@ To run a system as tracker
 
 **Step 2:**     
 To run a system as a server
-* In another tab on the terminal
+* In another tab on the terminal, cd into server 
 <pre><code>python server.py (ip address) 8081</code></pre>
 * The server starts running
 
