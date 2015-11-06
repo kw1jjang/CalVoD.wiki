@@ -13,7 +13,7 @@ It will perform the following: 1) create a ./log directory; 2) create ./users/us
 **Step 3: run cache and user**                         
 1. Open another session, cd to ./caches/cache001, and run   
 <pre><code>python ../../cache.py 1</code></pre>
-2. Open another session, cd to ./users/user001, and run
+2. Open another session, cd to ./users/user001, and run   
 <pre><code>python ../../user_gui.py ../../development.ini</code></pre>
 3. Select the video file that you want to watch
             
