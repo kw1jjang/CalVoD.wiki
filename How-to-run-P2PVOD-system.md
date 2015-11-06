@@ -1,29 +1,26 @@
-**Step 1:**       
-Encode video files:            
-1. Move to the directory, where all the video files (*.flv) (*.mkv) files are stored.         
-2. Encode the video with the following command (the video can have arbitrary name, the encoder used to require a file-NAME.ext format, but it is not a requirement anymore) 
+**Step 1: Encode new video files**
+1. Change directory to the project directory, where all unencoded video files (*.flv) (*.mkv) are stored
+2. Encode the video with the following command
 <pre><code>python encode_new.py FILENAME.flv</code></pre>  
-3. The number of chunks of the video file is determined by the average bitrate of the file and the encoded chunks of the file are stored in the FILENAME directory inside the server directory.         
-4. video_info.csv will be updated automatically, which will be used later by the tracker (will make it more robust later)
+3. The number of chunks of the video file is determined by the average bitrate of the file and the encoded chunks of the file are stored in the FILENAME directory inside ./server   
+4. video_info.csv will be updated automatically, which will be used later by the tracker. It is not a requirement now since we have added functionality to automatically detect the encoded videos inside ./server
 
-
-**Step 2:**
-To run the tracker and server:             
-1. Create a directory log.    
-2. Run ./run.sh
-<pre><code>./run.sh</code></pre>  
-        
+**Step 2: run the tracker and server**
+run the following command
+<pre><code>./run.sh</code></pre>
+It will perform the following: 1) create a ./log directory; 2) create ./users/user001 and ./caches/cache001 directories if not exist; 3) ./kill_all.sh 4) ./populate_tracker.sh 5) ./populate_server.sh
             
-**Step 3:**          
-To implement the caches and users:          
-1. Open another tab on the terminal and run ./populate_cache.sh      
-            <pre><code>./populate_cache.sh</code></pre>     2. Open another tab on the terminal and run ./populate_users.sh         
-      <pre><code>./populate_user.sh</code></pre>     3. Select the video file that you want to watch.             
+**Step 3: run cache and user**                   
+1. Open another session, cd to ./caches/cache001, and run   
+<pre><code>python ../../cache.py 1</code></pre>
+2. Open another session, cd to ./users/user001, and run
+<pre><code>python ../../user_gui.py ../../development.ini</code></pre>
+3. Select the video file that you want to watch
             
-**Step 4:**               
-To terminate the system:             
-1. Run ./kill_all.sh    
-         <pre><code>./kill_all.sh</code></pre>      (Note: In each of kill_tracker, kill_server, kill_caches, kill_user, make sure that python process is capitalized or non-capitalized, depending on local installation of Python.)     
+**Step 4: terminate the system**                         
+Run:
+<pre><code>./kill_all.sh</code></pre>
+(Note: In each of kill_tracker, kill_server, kill_caches, kill_user, make sure that python process is capitalized or non-capitalized, depending on local installation of Python.)
 
 **To run Across Multiple Machines**
 
