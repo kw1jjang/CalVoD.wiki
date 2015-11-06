@@ -1,16 +1,16 @@
-**Step 1: Encode new video files**
+**Step 1: Encode new video files**                         
 1. Change directory to the project directory, where all unencoded video files (*.flv) (*.mkv) are stored
 2. Encode the video with the following command
 <pre><code>python encode_new.py FILENAME.flv</code></pre>  
 3. The number of chunks of the video file is determined by the average bitrate of the file and the encoded chunks of the file are stored in the FILENAME directory inside ./server   
 4. video_info.csv will be updated automatically, which will be used later by the tracker. It is not a requirement now since we have added functionality to automatically detect the encoded videos inside ./server
 
-**Step 2: run the tracker and server**
+**Step 2: run the tracker and server**                         
 run the following command
 <pre><code>./run.sh</code></pre>
 It will perform the following: 1) create a ./log directory; 2) create ./users/user001 and ./caches/cache001 directories if not exist; 3) ./kill_all.sh 4) ./populate_tracker.sh 5) ./populate_server.sh
             
-**Step 3: run cache and user**
+**Step 3: run cache and user**                         
 1. Open another session, cd to ./caches/cache001, and run   
 <pre><code>python ../../cache.py 1</code></pre>
 2. Open another session, cd to ./users/user001, and run
@@ -18,7 +18,6 @@ It will perform the following: 1) create a ./log directory; 2) create ./users/us
 3. Select the video file that you want to watch
             
 **Step 4: terminate the system**                         
-Run:
 <pre><code>./kill_all.sh</code></pre>
 (Note: In each of kill_tracker, kill_server, kill_caches, kill_user, make sure that python process is capitalized or non-capitalized, depending on local installation of Python.)
 
