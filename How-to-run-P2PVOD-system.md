@@ -10,7 +10,7 @@ run the following command
 <pre><code>./run.sh</code></pre>
 It will perform the following: 1) create a ./log directory; 2) create ./users/user001 and ./caches/cache001 directories if not exist; 3) ./kill_all.sh 4) ./populate_tracker.sh 5) ./populate_server.sh
             
-**Step 3: run cache and user**                   
+**Step 3: run cache and user**
 1. Open another session, cd to ./caches/cache001, and run   
 <pre><code>python ../../cache.py 1</code></pre>
 2. Open another session, cd to ./users/user001, and run
