@@ -16,7 +16,7 @@ EXACT steps on how to run the system on my laptop:
 
 8. Next, use a 2nd terminal and enter the server folder.
 
-9 Type in "xdg-open ." to open up the file explorer. You should see the list of videos and two text files. Delete the two text files.
+9. Type in "xdg-open ." to open up the file explorer. You should see the list of videos and two text files. Delete the two text files.
 
 10. Double click on the user_log folder, and delete all files in here (this is so that the python functions to return the most recent data have a minimum number of logs to parse through).
 
