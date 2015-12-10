@@ -44,6 +44,8 @@ EXACT steps on how to run the system on my laptop:
 
 20. Let all of the caches connect.
 
+    **MAKE SURE THAT THE URL IN DEVELOPMENT.INI IS CORRECT. IF IT IS IPV6, ENSURE THAT THE IPV6 ADDRESS IS SURROUNDED BY []. Fore example: http://[2607:f140:400:a00d:8554:82a7:1c3b:635e]:8080/req/ **
+
 21. Run ./populate_demo_user.sh
 
 22. Enter 1 and then enter 30.
