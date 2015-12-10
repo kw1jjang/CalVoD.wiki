@@ -14,6 +14,8 @@ EXACT steps on how to run the system on my laptop:
 
 7. Type in: python tracker.py public 8080 (if public) python tracker.py 8080 (for localhost)
 
+   *If possible run publically so that other computers can show the Data Visualization instead of splitting the laptop screen 50/50*
+
 8. Next, use a 2nd terminal and enter the server folder.
 
 9. Type in "xdg-open ." to open up the file explorer. You should see the list of videos and two text files. Delete the two text files.
