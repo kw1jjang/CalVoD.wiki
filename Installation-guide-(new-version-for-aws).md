@@ -39,11 +39,11 @@ sudo python setup.py install
 * Follow this tutorial to manually install mediainfo: http://www.w3bootstrap.com/get-media-information-audio-video-files-mediainfo/#more-53
 * Then install python wrapper:
 ```
+sudo yum install python-devel
 sudo easy_install pymediainfo
 ```
 * If you get an error when you try to encode, chances are that you do not have lxml
 ```
-sudo yum install python-devel
 sudo easy_install lxml
 ```
 * If lxml does not install via easy_install, then you are missing dependencies
@@ -58,15 +58,25 @@ sudo apt-get install libxslt1-dev
 ```
 
 **Erasure Coding**
-* zfec 1.4.24 (http://pypi.python.org/pypi/zfec)
-* Alternatively, you can run python's "easy_install zfec"    
+* zfec 1.4.24 documentation: http://pypi.python.org/pypi/zfec
+* Alternatively, you can install via easy_install
+```
+sudo easy_install zfec
+```
 * NOTE: jErasure can be used but zfec provides python APIs. Also, in terms of performance, it does well. (http://www.usenix.org/events/fast09/tech/full_papers/plank/plank.pdf)   
 * Install Python 2.7 setuptools http://pypi.python.org/pypi/setuptools
 * There are a few issues with running easy_install on Mac OS X with XCode 4 installed. Re-install Python 2.7 and setuptools in this case, and run
-* sudo ARCHFLAGS="-arch i386 -arch x86_64" easy_install zfec
-* If problems happen on gcc (EC2): sudo yum install gcc
-* If no Python.h found (EC2): sudo yum install python-devel
-* Then sudo easy_install zfec will work.    
+```
+sudo ARCHFLAGS="-arch i386 -arch x86_64" easy_install zfec
+```
+* If problems happen on gcc (EC2)
+```
+sudo yum install gcc
+```
+* If no Python.h found (EC2): 
+```
+sudo yum install python-devel
+```
 
 **Video Handling**
 * Best video manipulation library for python? (http://stackoverflow.com/questions/220866/best-video-manipulation-library-for-python)
