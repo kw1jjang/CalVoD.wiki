@@ -13,6 +13,11 @@ git clone git@github.com:kw1jjang/P2PVoD.git
 ```
 
 **FTP Server library**
+* Before installing the FTP server library, some other libraries might be installed:
+```
+sudo yum install gcc
+sudo easy_install pysendfile
+```
 * The library pyftpdlib can be found here: https://code.google.com/p/pyftpdlib/downloads/list, more information can be found here: https://pypi.python.org/pypi/pyftpdlib
 * The best way to download pyftpdlib is through easy_install (must use version 1.4.0):  
 ```
@@ -20,12 +25,14 @@ sudo easy_install pyftpdlib==1.4.0
 ```
 
 **FTP Backend**
-*  ftplib (http://docs.python.org/library/ftplib.html)
-* Using smartftp version (https://github.com/lenz/python-smartftp)
-*  To change FTP usage, change ftplib inside smartftp folder.
-* Then run setup.py install.
-* This should be done sparingly. If anything, create the ftpclient class such that it inherits from ftplib functions, and overwrite those instead. We do not want to inherently change the inner workings of ftplib, as it is a general Python library.
-* FTP data transfers set up passively, as client is most likely behind a NAT as well and will have public/private IP discrepancy.
+* ftplib documentation: http://docs.python.org/library/ftplib.html
+* Clone the smartftp github repo, and install:
+```
+git clone git@github.com:lenz/python-smartftp.git
+cd python-smartftp
+sudo python setup.py install
+```
+* This should be done sparingly. If anything, create the ftpclient class such that it inherits from ftplib functions, and overwrite those instead. We do not want to inherently change the inner workings of ftplib, as it is a general Python library. FTP data transfers set up passively, as client is most likely behind a NAT as well and will have public/private IP discrepancy.
 
 **Metadata Reader**
 * First download Mediainfo from here: https://mediaarea.net/en/MediaInfo/Download
