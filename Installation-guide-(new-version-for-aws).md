@@ -5,9 +5,9 @@
 * Update the libraries on AWS
 ```
 sudo yum update
-sudo yum install git (in case no git is installed)
+sudo yum install git
 ```
-* Clone the remote repository onto the instance
+* Clone the remote repository onto the instance. If you are using this ec2 instance for the first time, you'd have to follow these instructions (https://help.github.com/articles/generating-an-ssh-key/) to generate an Github SSH key first
 ```
 git clone git@github.com:kw1jjang/P2PVoD.git
 ```
