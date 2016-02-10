@@ -22,6 +22,7 @@ git clone git@github.com:kw1jjang/P2PVoD.git
 * Before installing the FTP server library, some other libraries might be installed:
 ```
 sudo yum install gcc
+sudo yum install libffi-devel
 sudo easy_install pysendfile
 ```
 * The library pyftpdlib can be found here: https://code.google.com/p/pyftpdlib/downloads/list, more information can be found here: https://pypi.python.org/pypi/pyftpdlib
