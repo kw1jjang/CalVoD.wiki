@@ -1,5 +1,5 @@
 **SSH into the EC2 instance**
-* 
+* ssh -i PATH_TO_KEY_PAIR ec2-user@YOUR_EC2_IP_ADDRESS
 
 **Clone the repository**
 * Update the libraries on AWS
@@ -7,21 +7,17 @@
 sudo yum update
 sudo yum install git
 ```
-* Clone the remote repository onto the instance. If you are using this ec2 instance for the first time, you'd have to follow these instructions (https://help.github.com/articles/generating-an-ssh-key/) to generate an Github SSH key first
+* Clone the remote repository onto the instance. If you are using this ec2 instance for the first time, you'd have to follow these instructions (https://help.github.com/articles/generating-an-ssh-key/) to generate an Github SSH key first, after that:
 ```
 git clone git@github.com:kw1jjang/P2PVoD.git
 ```
 
 **FTP Server library**
-* https://code.google.com/p/pyftpdlib/downloads/list
-* Must use version 1.4.0
-* sudo easy_install pyftpdlib==1.4.0
-
-* Above is not correct. must use pyftpdlib version 0.7.0
-* Otherwise cache will not run properly. Install by:
-* sudo easy_install pyftpdlib==0.7.0
-        
-https://pypi.python.org/pypi/pyftpdlib
+* The library pyftpdlib can be found here: https://code.google.com/p/pyftpdlib/downloads/list, more information can be found here: https://pypi.python.org/pypi/pyftpdlib
+* The best way to download pyftpdlib is through easy_install (must use version 1.4.0):  
+```
+sudo easy_install pyftpdlib==1.4.0
+```
 
 **FTP Backend**
 *  ftplib (http://docs.python.org/library/ftplib.html)
