@@ -113,3 +113,8 @@ Then you can run VLC as a root.
 sudo easy_install ec2-ssh
 sudo yum install numpy
 ```
+
+**Copy files into EC2**
+``
+scp -i PATH_TO_KEY_PAIR PATH_TO_LOCAL_FILE  ubuntu@ec2-user@EC2_IP_ADDRESS~/DESTINATION_PATH
+```
