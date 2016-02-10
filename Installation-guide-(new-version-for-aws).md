@@ -1,7 +1,11 @@
+**SSH into the EC2 instance**
+* 
+
 **Clone the repository**
 * Update the libraries on AWS
 ```
 sudo yum update
+sudo yum install git (in case no git is installed)
 ```
 * Clone the remote repository onto the instance
 ```
