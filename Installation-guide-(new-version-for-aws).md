@@ -35,17 +35,27 @@ sudo python setup.py install
 * This should be done sparingly. If anything, create the ftpclient class such that it inherits from ftplib functions, and overwrite those instead. We do not want to inherently change the inner workings of ftplib, as it is a general Python library. FTP data transfers set up passively, as client is most likely behind a NAT as well and will have public/private IP discrepancy.
 
 **Metadata Reader**
-* First download Mediainfo from here: https://mediaarea.net/en/MediaInfo/Download
-* Make sure that you get the Command Line Interface (CLI) and not GUI.
-* If using Ubuntu, can download with sudo apt-get mediainfo
+* (Not applicable here) download Mediainfo from here: https://mediaarea.net/en/MediaInfo/Download, Make sure that you get the Command Line Interface (CLI) and not GUI. If using Ubuntu, can download with sudo apt-get mediainfo
+* Follow this tutorial to manually install mediainfo: http://www.w3bootstrap.com/get-media-information-audio-video-files-mediainfo/#more-53
 * Then install python wrapper:
-* easy_install pymediainfo
-* This is only needed if you intend to encode files.
+```
+sudo easy_install pymediainfo
+```
 * If you get an error when you try to encode, chances are that you do not have lxml
-* Install lxml via easy_install: easy_install lxml
-* If lxml does not install via easy_install, then you are missing dependencies.
-* If using yum install, type in yum install libxslt-devel libxml2-devel
-* If using apt-get, type in sudo apt-get install libxml2-dev and then sudo apt-get install libxslt1-dev
+```
+sudo yum install python-devel
+sudo easy_install lxml
+```
+* If lxml does not install via easy_install, then you are missing dependencies
+```
+sudo yum install libxslt-devel
+sudo yum install libxml2-devel
+```
+* If using apt-get, type in 
+```
+sudo apt-get install libxml2-dev
+sudo apt-get install libxslt1-dev
+```
 
 **Erasure Coding**
 * zfec 1.4.24 (http://pypi.python.org/pypi/zfec)
