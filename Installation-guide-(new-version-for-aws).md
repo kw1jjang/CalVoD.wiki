@@ -1,5 +1,7 @@
-**IMPLEMENTATION OF CACHE AND USER**         
-In this system we use require additional libraries. Download the following:         
+**AWS update**
+```{r, engine='bash', count_lines}
+wc -l en_US.twitter.txt 
+```
 
 **FTP Server library**
 * https://code.google.com/p/pyftpdlib/downloads/list
