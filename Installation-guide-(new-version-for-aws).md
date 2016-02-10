@@ -78,23 +78,21 @@ sudo yum install gcc
 sudo yum install python-devel
 ```
 
-**Video Handling**
+**Video Handling (needed for AWS?)**
 * Best video manipulation library for python? (http://stackoverflow.com/questions/220866/best-video-manipulation-library-for-python)
 * PyMedia (http://pymedia.org/tut/) is a Python library for accessing and manipulating media files. It makes audio and video playback/creation a snap for even a newcomer to programming. This tutorial aims to walk you through installing and using the PyMedia library. => Seems like not working on Mac
 * pyffmpeg (http://code.google.com/p/pyffmpeg/) is a software package containing libraries and utilities for encoding, decoding and converting audio and video files. It includes libavcodec, a leading audio/video codec library that can work with most video and audio formats. This library generally uses its own codec. And thus it does not depend on your operating system installed libraries. Using FFmpeg and libavcodec you can develop applications that can parse and display video files and be sure they will work on most platform, including of course Linux, Macintosh, and Windows boxes.
 * pyglet (http://www.pyglet.org/)     
 
 **IMPLEMENTATION OF TRACKER**         
-Tracker is a web server. In order to implement this web server in python we use webpy (http://webpy.org).
-
-To install webpy: sudo pip install web.py
-The above is now out of date. You must install the specific version of webpy here:
-https://github.com/webpy/webpy/tree/25a5417ce5e8dd684026f85f5b7648c69db37359
-Either download the zip at this url and run: python setup.py install or
+* Tracker is a web server. In order to implement this web server in python we use webpy (http://webpy.org). You must install the specific version of webpy here: https://github.com/webpy/webpy/tree/25a5417ce5e8dd684026f85f5b7648c69db37359
+```
 git clone https://github.com/webpy/webpy.git
+cd webpy
 git checkout 25a5417ce5
-python setup.py install      
-   
+sudo python setup.py install
+```
+
 **IMPLEMENTATION OF VIDEO PLAYER**       
 Currently the video files we use in this system are .flv files.   
 The VLC player is an appropriate player for this system, since it is capable of playing broken videos.  
@@ -105,20 +103,8 @@ http://www.hackersgarage.com/vlc-is-not-supposed-to-be-run-as-root-sorry-solutio
 Then you can run VLC as a root.       
      
  
-**Various Python packages**
-* sudo easy_install ec2-ssh
-* sudo easy_install numpy
-
-**SCP**
-* scp -i <sshkey> <local-file-path> ec2-user@ec2-174-129-174-31.compute-1.amazonaws.com:.
-* Substitute in EC2 instance's specified public IP
-
-**SSH**
-* ssh -i key2.pem ec2-user@ec2-174-129-174-31.compute-1.amazonaws.com
-* Substitute in EC2 instance's specified public IP
-
-**Git (SSH key install on EC2 servers)**
-* https://help.github.com/articles/set-up-git
-* git init
-* git remote add origin git@github.com:yanlisa/P2PVideoShare.git
-* git pull origin master
+**Various Other Python packages**
+```
+sudo easy_install ec2-ssh
+sudo yum install numpy
+```
