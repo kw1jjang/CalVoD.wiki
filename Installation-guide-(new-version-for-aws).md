@@ -1,6 +1,11 @@
-**AWS update**
+**Clone the repository**
+* Update the libraries on AWS
 ```
-wc -l en_US.twitter.txt 
+sudo yum update
+```
+* Clone the remote repository onto the instance
+```
+git clone git@github.com:kw1jjang/P2PVoD.git
 ```
 
 **FTP Server library**
