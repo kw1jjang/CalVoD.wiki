@@ -4,7 +4,9 @@
 
 
 **SSH into the EC2 instance**
-* ssh -i PATH_TO_KEY_PAIR ec2-user@YOUR_EC2_IP_ADDRESS
+```
+ssh -i PATH_TO_KEY_PAIR ec2-user@YOUR_EC2_IP_ADDRESS
+```
 
 **Clone the repository**
 * Update the libraries on AWS
