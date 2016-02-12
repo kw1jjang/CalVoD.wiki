@@ -109,8 +109,9 @@ MacOS : Install VLC. Copy VLC into VLC2. Do the following.
 http://www.hackersgarage.com/vlc-is-not-supposed-to-be-run-as-root-sorry-solution.html
 Then you can run VLC as a root.       
 
-**Various Other Python packages**
+**Various Other Python packages needs to be installed**
 ```
+sudo easy_install pyutil
 sudo easy_install ec2-ssh
 sudo yum install numpy
 ```
