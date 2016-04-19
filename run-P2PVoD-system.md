@@ -1,3 +1,4 @@
+# Run on single machine (locally)
 **Step 1: Encode new video files**                         
 1. Change directory to the project directory, where all unencoded video files (*.flv) (*.mkv) are stored   
 2. Encode the video with the following command   
@@ -57,7 +58,7 @@ Currently, ipv4 users cannot connect to caches or servers that are on ipv6. Ipv6
 * To terminate the system, run kill_all.sh
 
 
-# Run on Multiple Machine
+# Run on Multiple Machine (publicly)
 **Step 1:**           
 To run a system as tracker
 * Find out the ipv6 address of the system
