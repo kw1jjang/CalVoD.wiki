@@ -1,6 +1,7 @@
 ===last updated on 4/28/2016 ===
 
 useful AWS EC2 links:
+
 https://aws.amazon.com/ec2/pricing/
 http://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ebs-ec2-config.html
 https://aws.amazon.com/ec2/instance-types/
