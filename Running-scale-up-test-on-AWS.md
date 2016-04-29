@@ -32,13 +32,26 @@ and type Enter twice (this will auto config and run them)
 
 
 **Run cache**
-* in the instance that is planning to run multiple cache:
+* in the instance that is planning to run multiple caches:
 
 * first change the tracker address in development.ini and tracker_address.txt using following command
 ```
 python change_tracker_address.py SERVER_ADDRESS
 ```
-* then run the caches, it will ask for the number of tracker to run (default 5)
+* then run the caches, it will ask for the number of caches to run (default 5)
 ```
 ./populate_caches_public.sh
 ```
+
+**Run user**
+* in the instance that is planning to run multiple users:
+* first change the tracker address in development.ini and tracker_address.txt using following command
+```
+python change_tracker_address.py SERVER_ADDRESS
+```
+* then run the users, it will ask for the number of users to run (default 5)
+```
+./populate_users.sh
+```
+* this script will populate multiple users that will randomly choose the existing movies in the server, after watching the previous one
+
