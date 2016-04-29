@@ -21,3 +21,23 @@ to
 public_address = urllib2.urlopen('http://icanhazip.com').read().strip('\n') #for AWS
 ```
 This make sure that although the tracker and server runs locally on EC2 instance, their public ip is still accessible by the nodes from the internet
+
+
+**Run tracker and server**
+in the instance that is planning to run tracker and server:
+```
+./run.sh
+```
+and type Enter twice (this will auto config and run them)
+
+**Run cache**
+in the instance that is planning to run multiple cache:
+
+first change the tracker address in development.ini and tracker_address.txt using following command
+```
+python change_tracker_address.py SERVER_ADDRESS
+```
+then run the caches, it will ask for the number of tracker to run (default 5)
+```
+./populate_caches_public.sh
+```
