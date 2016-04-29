@@ -119,4 +119,24 @@ sudo yum install numpy
 **Copy files into EC2**
 ```
 scp -i PATH_TO_KEY_PAIR PATH_TO_LOCAL_FILE ec2-user@EC2_IP_ADDRESS:DESTINATION_PATH
+```             
+
+**VLC player**              
+Install the VLC player in the system        
+http://www.videolan.org/vlc/index.html          
+
+Download and install the python bindings       
+https://wiki.videolan.org/Python_bindings/             
+
+**User Interface**       
+Install the python Tkinter library             
+```
+apt-get install python-tk
+```          
+
+Install the python PIL library             
+```
+sudo apt-get build-dep python-imaging
+sudo apt-get install libjpeg8 libjpeg62-dev libfreetype6 libfreetype6-dev
+sudo pip install Pillow
 ```
