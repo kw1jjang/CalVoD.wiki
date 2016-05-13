@@ -22,14 +22,21 @@ This folder should be located in the same directory as tracker.py, and will cont
 Or by going to that url in your web browser. This will reset the known caches, servers, and users connected to the system. When starting the system, it is required that this is empty, otherwise users in the future will try to connect to caches and servers that are nonexistant.
 
 **Step 3: run the server**
-Next, change into the server directory and create a folder called "user_log". Next, run:
+Next, change into the server directory and create a folder called "user_log". Then, run:
 <pre><code>python ../server.py port_number</pre></code>
 
+To run locally, or
+<pre><code>python ../server.py public port_number</pre></code>
+to run publically. The port_number of the server must be different from the port_number of the tracker.
 
 
- 
+**Alternative to Steps 1 and 2**
+In order to initialize the tracker and user, one is also able to run the command:
+
 <pre><code>./run.sh</code></pre>
-It will perform the following: 1) create a ./log directory; 2) create ./users/user001 and ./caches/cache001 directories if not exist; 3) ./kill_all.sh 4) ./populate_tracker.sh 5) ./populate_server.sh
+Doing this will perform the following: 1) create a ./log directory; 2) create ./users/user001 and ./caches/cache001 directories if not exist; 3) ./kill_all.sh 4) ./populate_tracker.sh 5) ./populate_server.sh
+
+The script will then ask you where you would like the system to be ran.
             
 **Step 3: run cache and user**                         
 1. Open another session, cd to ./caches/cache001, and run   
