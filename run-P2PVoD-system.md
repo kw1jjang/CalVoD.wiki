@@ -22,6 +22,7 @@ This folder should be located in the same directory as tracker.py, and will cont
 Or by going to that url in your web browser. This will reset the known caches, servers, and users connected to the system. When starting the system, it is required that this is empty, otherwise users in the future will try to connect to caches and servers that are nonexistant.
 
 **Step 3: run the server**
+
 Next, change into the server directory and create a folder called "user_log". Then, run:
 <pre><code>python ../server.py port_number</pre></code>
 
@@ -31,6 +32,7 @@ to run publically. The port_number of the server must be different from the port
 
 
 **Alternative to Steps 2 and 3**
+
 In order to initialize the tracker and user, one is also able to run the command:
 
 <pre><code>./run.sh</code></pre>
