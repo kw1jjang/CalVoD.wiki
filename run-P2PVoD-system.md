@@ -33,6 +33,7 @@ to run publically. The port_number of the server must be different from the port
 
 **Alternative to Steps 2 and 3**
 
+
 In order to initialize the tracker and user, one is also able to run the command:
 
 <pre><code>./run.sh</code></pre>
