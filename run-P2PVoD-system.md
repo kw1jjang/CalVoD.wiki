@@ -42,7 +42,36 @@ Doing this will perform the following: 1) create a ./log directory; 2) create ./
 The script will then ask you where you would like the system to be ran.
        
 **Step 4: Running Caches**
+Caches can connect to the system once a Tracker and a Server are running. To start a cache, go to (or create) a the folders:
 
+./caches/cache_x/
+
+Where cache_x can be any file name that you want. This is where the contents of the cache will be stored. Then go to this directory and run:
+
+<pre><code>python ../../cache.py port_number public username password multiplier</code></pre>
+
+To run publically, or
+
+<pre><code>python ../../cache.py port_number 0.0.0.0 username password multiplier</code></pre>
+
+For running locally.
+
+If the username, password, and multiplier are not specified, then a cache will default to using username 'ryan' password '11111' and multiplier '1' for logging in to the tracker.
+
+If you are running a cache on AWS, then go into the cache.py code near lines 817+818 and lines 842+843. Uncomment the top line and comment out the bottem line such that it is the following:
+
+<pre><code>
+ config = [sys.argv[1], '0.0.0.0', str(60000+int(sys.argv[1])), sys.argv[2], 15000000]
+ #config = [sys.argv[1], sys.argv[2], str(60000+int(sys.argv[1])), sys.argv[2], 15000000]
+
+</code></pre>
+
+And
+
+<pre><code>
+ #config = [sys.argv[1], '0.0.0.0', str(60000+int(sys.argv[1])), sys.argv[2], 15000000]
+ config = [sys.argv[1], sys.argv[2], str(60000+int(sys.argv[1])), sys.argv[2], 15000000]
+</code></pre>
 
 
      
