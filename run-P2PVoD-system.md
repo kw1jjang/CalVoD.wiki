@@ -104,13 +104,11 @@ Make sure that the tracker address inside of development.ini matches the address
 
 Due to how IPv4 and IPv6 differs, IPv4 users cannot connect to caches or servers that are on IPv6. IPv6 caches and users can, however, connect to servers and caches that are on IPv4.
 
-**OVERVIEW**
+**Additional Notes**
 * First when we run the ./run.sh file, it first removes the existing log.    
-*  Then the populate_tracker.sh initiates the tracker. The tracker maintains a database. It reads and writes into the log files. The tracker registers or removes the users, caches, videos and servers in the database.     
-* Before running the server we have to reset the server.    
+*  Then, the populate_tracker.sh initiates the tracker. The tracker maintains a database. It reads and writes into the log files. The tracker registers or removes the users, caches, videos and servers in the database.     
+* Before running the server, the tracker should be reset.    
 * Then the populate_server.sh initiates the server. The server allows new client connection using FTP server. The server is registered with the tracker and the videos and registered with the tracker.   
-* The populate_cache.sh creates a directory called caches and makes subdirectories numbered 1,2,3.. and cleans the directories before running cache.py.    
-* The cache.py manages the cache-server, maintains an actual connection with the server and check if the cache is properly serving the user needs. Each cache has an handler that takes care of connection with that cache.   
-* The populate_users.sh creates a directory called users and makes subdirectories numbered 1,2,3.. and cleans the directories before running user.py.    
-* The user is asked to choose a video from a list of videos that he wants to watch. The user.py connects the user to the server. The caches are downloaded from the server and remaining video is downloaded from the server directly.    
-* To terminate the system, run kill_all.sh
+* To create mass caches, run ./populate_caches_public.sh or ./populate_caches_local.sh. All cache data will be stored in their directories located inside of the caches folder.   
+* The cache.py manages the caches. This maintains an actual connection with the server and checks if the caches are properly serving the user needs. Each cache has an handler that takes care of connection with that cache.   
+* To run multiple users at once, use ./populate_users.sh. Note that for autonomous users, the python script user_gui_demo.py is executed as opposed to user_gui.py.
