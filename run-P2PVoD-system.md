@@ -1,4 +1,4 @@
-# Run on single machine (locally)
+# Setting up and Running the System
 **Step 1: Encode new video files**                         
 1. Change directory to the project directory, where all unencoded video files (*.flv) (*.mkv) are stored   
 2. Encode the video with the following command   
