@@ -6,8 +6,24 @@
 3. The number of chunks of the video file is determined by the average bitrate of the file and the encoded chunks of the file are stored in the FILENAME directory inside ./server   
 4. Once the server is ran, the server will search the contents of the encoded videos located in the ./server file, and update the list of available videos given to the tracker.
 
-**Step 2: run the tracker and server**                         
+**Step 2: run the tracker**                         
 run the following command
+<pre><code>python tracker.py port_number</code></pre>
+
+This will run the tracker on your localhost of your machine at port port_number. By default, this is ran on port 8080. Alternatively, you can initialize the tracker on your public IP address via:
+<pre><code>python tracker.py public port_number</code></pre>
+
+This will fetch your public IP address, and run the tracker at the IP address specified on port port_number. In order for the tracker to properly run, a folder called log must be created. Note: if you are running the system on AWS, you will want to run the tracker via "python tracker.py port_number". AWS will make this website broadcast publicly for you.
+<pre><code>mkdir log</code></pre>
+
+This folder should be located in the same directory as tracker.py, and will contain information created during run time of the tracker. After running the tracker, it is best to reset the contents stored in the tracker via:
+curl http
+
+**Step 3: run the server**
+Next, change into the server directory and create a folder called "user_log". Next, run:
+<pre><code>python ../server.py port_number</pre></code>
+
+ 
 <pre><code>./run.sh</code></pre>
 It will perform the following: 1) create a ./log directory; 2) create ./users/user001 and ./caches/cache001 directories if not exist; 3) ./kill_all.sh 4) ./populate_tracker.sh 5) ./populate_server.sh
             
