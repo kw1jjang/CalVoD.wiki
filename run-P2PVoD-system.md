@@ -30,14 +30,19 @@ To run locally, or
 to run publically. The port_number of the server must be different from the port_number of the tracker.
 
 
-**Alternative to Steps 1 and 2**
+**Alternative to Steps 2 and 3**
 In order to initialize the tracker and user, one is also able to run the command:
 
 <pre><code>./run.sh</code></pre>
 Doing this will perform the following: 1) create a ./log directory; 2) create ./users/user001 and ./caches/cache001 directories if not exist; 3) ./kill_all.sh 4) ./populate_tracker.sh 5) ./populate_server.sh
 
 The script will then ask you where you would like the system to be ran.
-            
+       
+**Step 4: Running Caches**
+
+
+
+     
 **Step 3: run cache and user**                         
 1. Open another session, cd to ./caches/cache001, and run   
 <pre><code>python ../../cache.py 1</code></pre>
