@@ -17,11 +17,15 @@ This will fetch your public IP address, and run the tracker at the IP address sp
 <pre><code>mkdir log</code></pre>
 
 This folder should be located in the same directory as tracker.py, and will contain information created during run time of the tracker. After running the tracker, it is best to reset the contents stored in the tracker via:
-curl http
+<pre><code>curl http://tracker_ip_address:port_number/req/RESET</code></pre>
+
+Or by going to that url in your web browser. This will reset the known caches, servers, and users connected to the system. When starting the system, it is required that this is empty, otherwise users in the future will try to connect to caches and servers that are nonexistant.
 
 **Step 3: run the server**
 Next, change into the server directory and create a folder called "user_log". Next, run:
 <pre><code>python ../server.py port_number</pre></code>
+
+
 
  
 <pre><code>./run.sh</code></pre>
