@@ -29,11 +29,10 @@ Next, change into the server directory and create a folder called "user_log". Th
 
 To run locally, or
 <pre><code>python ../server.py public port_number</pre></code>
+
 to run publically. The port_number of the server must be different from the port_number of the tracker.
 
-
 **Alternative: to Steps 2 and 3**
-
 
 In order to initialize the tracker and user, one is also able to run the command:
 
