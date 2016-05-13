@@ -32,7 +32,7 @@ To run locally, or
 to run publically. The port_number of the server must be different from the port_number of the tracker.
 
 
-**Alternative to Steps 2 and 3**
+**Alternative: to Steps 2 and 3**
 
 
 In order to initialize the tracker and user, one is also able to run the command:
