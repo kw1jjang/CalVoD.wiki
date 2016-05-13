@@ -7,7 +7,7 @@
 4. Once the server is ran, the server will search the contents of the encoded videos located in the ./server file, and update the list of available videos given to the tracker.
 
 
-**Step 2: run the tracker**                         
+**Step 2: Running the Tracker**                         
 run the following command
 <pre><code>python tracker.py port_number</code></pre>
 
@@ -22,7 +22,7 @@ This folder should be located in the same directory as tracker.py, and will cont
 
 Or by going to that url in your web browser. This will reset the known caches, servers, and users connected to the system. When starting the system, it is required that this is empty, otherwise users in the future will try to connect to caches and servers that are nonexistant.
 
-**Step 3: run the server**
+**Step 3: Running the Server**
 
 Next, change into the server directory and create a folder called "user_log". Then, run:
 <pre><code>python ../server.py port_number</pre></code>
@@ -41,7 +41,7 @@ Doing this will perform the following: 1) create a ./log directory; 2) create ./
 
 The script will then ask you where you would like the system to be ran.
        
-**Step 4: Running Caches**
+**Step 4: Running the Caches**
 
 Caches can connect to the system once a Tracker and a Server are running. To start a cache, go to (or create) a the folders:
 
@@ -76,7 +76,7 @@ And
 
 
      
-**Step 5 Run the User**                         
+**Step 5 Running the Users**                         
 1. Open another session, cd to ./caches/cache001, and run   
 <pre><code>python ../../cache.py 1</code></pre>
 2. Open another session, cd to ./users/user001, and run   
