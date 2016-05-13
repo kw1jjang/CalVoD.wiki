@@ -42,6 +42,7 @@ Doing this will perform the following: 1) create a ./log directory; 2) create ./
 The script will then ask you where you would like the system to be ran.
        
 **Step 4: Running Caches**
+
 Caches can connect to the system once a Tracker and a Server are running. To start a cache, go to (or create) a the folders:
 
 ./caches/cache_x/
@@ -56,9 +57,9 @@ To run publically, or
 
 For running locally.
 
-If the username, password, and multiplier are not specified, then a cache will default to using username 'ryan' password '11111' and multiplier '1' for logging in to the tracker.
+If the username, password, and multiplier are not specified, then a cache will default to using username 'ryan' password '11111' and multiplier '1' for logging in to the tracker. To create an account, use your browser to visit the tracker and select sign up.
 
-If you are running a cache on AWS, then go into the cache.py code near lines 817+818 and lines 842+843. Uncomment the top line and comment out the bottem line such that it is the following:
+If you are running a cache on AWS, then go into the cache.py code near lines 817+818 and lines 842+843. Uncomment the top line and comment out the bottem line such that they are the following:
 
 <pre><code>
  config = [sys.argv[1], '0.0.0.0', str(60000+int(sys.argv[1])), sys.argv[2], 15000000]
@@ -75,40 +76,33 @@ And
 
 
      
-**Step 3: run cache and user**                         
+**Step 5 Run the User**                         
 1. Open another session, cd to ./caches/cache001, and run   
 <pre><code>python ../../cache.py 1</code></pre>
 2. Open another session, cd to ./users/user001, and run   
 <pre><code>python ../../user_gui.py ../../development.ini</code></pre>
 3. Select the video file that you want to watch
             
-**Step 4: terminate the system**                         
-<pre><code>./kill_all.sh</code></pre>
-(Note: In each of kill_tracker, kill_server, kill_caches, kill_user, make sure that python process is capitalized or non-capitalized, depending on local installation of Python.)
+**Step 6: Terminating the System**                         
+In order to close the system, all you need to do is close the processes. The cleanest way to do this, however, is to close all of the users first, followed by the caches, then the server, and finally the tracker (although it really does not matter). When a process is killed, that process will disconnect itself from the tracker.
 
-**To run Across Multiple Machines**
+**Special Notes for Running Across Multiple Machines**
+In order for one machine to connect to another machine, only the address of the tracker must be known. Before running a cache or user, check the contents of the file tracker_address.txt. This file should contain the tracker ip address. It should be in the form of:
 
-1. Run the tracker:
-<pre><code>python tracker.py IP_ADDRESS PORT</code></pre>
-If you want to run on localhost, just type in
-<pre><code>python tracker.py PORT</code></pre>
-or type in:
-<pre><code>python tracker.py 0.0.0.0 PORT</code></pre>
-2. Run the server:
-<pre><code>python server.py IP_ADDRESS ANOTHER_PORT</code></pre>
-3. Run the cache:
-<pre><code>python cache.py</code></pre>
-Enter the information it asks for. If using a different computer, make sure you type in your correct ip  address
-Also, make sure that the contents of tracker_address.txt is correct. It should be of the form of:
-<pre><code>http://ip_address:port/req/ for ipv4
-http://[ip_address]:port/req/ for ipv6</code></pre>
-If you are unsure of what it is supposed to be, just look at the contents of tracker_address.txt of the   computer that is running the tracker. The cache itself will be stored in whatever directory you call python in. For example, if you are in a directory called caches/cache001, then you want to type in python ../../cache.py to run cache.py and store the contents of the cache in the proper directory.
+<pre><code>
+http://ip_address:port/req/ for IPv4
+http://[ip_address]:port/req/ for IPv6
+</code></pre>
+When running the tracker, the contents of this file are updated automatically. The tracker and server must be located on the same machine in order for the system to properly run.
+
+If you are unsure of what it is supposed to be, just look at the contents of tracker_address.txt of the   computer that is running the tracker.
+
+When running a user, make sure that the tracker address inside of development.ini matches the address of the tracker
 4. Run the user:
 <pre><code>python user_gui.py development.ini</code></pre>
-Make sure that the tracker address inside of development.ini matches the address of the tracker. See above for details.
+Make sure that the tracker address inside of development.ini matches the address of the tracker that is found in tracker_address.txt. See step 5 for details.
 
-Issues:
-Currently, ipv4 users cannot connect to caches or servers that are on ipv6. Ipv6 caches and users can connect to servers and caches that are on ipv4.
+Due to how IPv4 and IPv6 differs, IPv4 users cannot connect to caches or servers that are on IPv6. IPv6 caches and users can, however, connect to servers and caches that are on IPv4.
 
 **OVERVIEW**
 * First when we run the ./run.sh file, it first removes the existing log.    
