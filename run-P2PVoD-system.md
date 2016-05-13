@@ -4,7 +4,7 @@
 2. Encode the video with the following command   
 <pre><code>python encode_new.py FILENAME.flv</code></pre>  
 3. The number of chunks of the video file is determined by the average bitrate of the file and the encoded chunks of the file are stored in the FILENAME directory inside ./server   
-4. video_info.csv will be updated automatically, which will be used later by the tracker. It is not a requirement now since we have added functionality to automatically detect the encoded videos inside ./server
+4. Once the server is ran, the server will search the contents of the encoded videos located in the ./server file, and update the list of available videos given to the tracker.
 
 **Step 2: run the tracker and server**                         
 run the following command
