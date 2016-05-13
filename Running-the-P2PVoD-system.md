@@ -76,12 +76,27 @@ And
 
 
      
-**Step 5 Running the Users**                         
-1. Open another session, cd to ./caches/cache001, and run   
-<pre><code>python ../../cache.py 1</code></pre>
-2. Open another session, cd to ./users/user001, and run   
+**Step 5 Running the Users**
+                         
+To run a user, go to or create the folders:
+
+./users/user_x
+
+The directory user_x can be named anything, and is where the video contents of a user is stored. In order to run a user, a tracker, server, and at least one cache must already be running. Next, edit the file called:
+
+development.ini
+
+And enter the address of the running tracker where it says "tracker_address." An example of this line is seen below:
+
+<pre><code>tracker_address = http://0.0.0.0:8080/req/</code></pre>
+
+Then, change to the user_x directory and type in:
+
 <pre><code>python ../../user_gui.py ../../development.ini</code></pre>
-3. Select the video file that you want to watch
+
+In order to run a user with the gui, please check the Wiki page titled "To run the Desktop Application."
+
+
             
 **Step 6: Terminating the System**                         
 In order to close the system, all you need to do is close the processes. The cleanest way to do this, however, is to close all of the users first, followed by the caches, then the server, and finally the tracker (although it really does not matter). When a process is killed, that process will disconnect itself from the tracker.
