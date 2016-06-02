@@ -1,5 +1,5 @@
 **Configure AWS**
-* Set up EC2 instance, get key_pair and instance ip address
+* Set up an EC2 instance, get key_pair and instance ip address
 * Configure the security group of your ec2 instance so that its ip address can be accessed by the browser (http://docs.aws.amazon.com/AWSEC2/latest/UserGuide/using-network-security.html)
 
 **SSH into the EC2 instance**
