@@ -1,8 +1,8 @@
 Welcome to the CalVoD wiki!
 
-Installation Guide on a new machine: [Installation Guide](https://github.com/kw1jjang/CalVoD/wiki/Installation-Guide)
+Installation Guide on a new machine: [Installation Guide] (https://github.com/kw1jjang/CalVoD/wiki/Installation-Guide)
 
-Run the CalVoD system (locally & publicly): [run CalVoD system](https://github.com/kw1jjang/CalVoD/wiki/run-P2PVoD-system)
+Run the CalVoD system (locally & publicly): [run CalVoD system](https://github.com/kw1jjang/CalVoD/wiki/run-CalVoD-system)
 
 Using AWS for large scale test: [Running scale up test on AWS](https://github.com/kw1jjang/CalVoD/wiki/Running-scale-up-test-on-AWS)                
 
