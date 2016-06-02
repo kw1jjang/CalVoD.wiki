@@ -1,5 +1,3 @@
-===last updated on 4/28/2016 ===
-
 useful AWS EC2 links:
 
 https://aws.amazon.com/ec2/pricing/
