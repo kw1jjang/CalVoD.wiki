@@ -15,7 +15,7 @@ sudo yum install git
 ```
 * Clone the remote repository onto the instance. If you are using this ec2 instance for the first time, you'd have to follow these instructions (https://help.github.com/articles/generating-an-ssh-key/) to generate an Github SSH key first, after that:
 ```
-git clone git@github.com:kw1jjang/P2PVoD.git
+git clone git@github.com:kw1jjang/CalVoD.git
 ```
 
 **FTP Server library**
